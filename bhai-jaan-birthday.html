@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy 23rd Birthday, Bhai Jaan</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Noto+Nastaliq+Urdu:wght@400;600&family=Hind+Siliguri:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#07191b;--bg2:#0e2d2b;--gold:#e0b862;--gold2:#a8802f;--ivory:#f7f0df;--rose:#d4647a;--mute:#b9c7c0;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:radial-gradient(circle at 50% 0,var(--bg2),var(--bg) 60%) fixed;color:var(--ivory);font:17px/1.7 "Hind Siliguri",system-ui,sans-serif;overflow-x:hidden}
+.serif{font-family:"Cormorant Garamond",Georgia,serif}
+.ur{font-family:"Noto Nastaliq Urdu","Noto Naskh Arabic",serif;direction:rtl;line-height:2.4}
+section{max-width:980px;margin:0 auto;padding:72px 22px}
+h2{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(30px,6vw,46px);font-weight:700;text-align:center;margin:0 0 8px;color:var(--gold)}
+.sub{text-align:center;color:var(--mute);margin:0 0 40px}
+.orn{display:block;margin:0 auto 22px;width:150px;height:14px;background:linear-gradient(90deg,transparent,var(--gold) 30%,var(--gold) 70%,transparent) center/100% 1px no-repeat}
+.orn::after{content:"✦";display:block;text-align:center;color:var(--gold);font-size:14px;line-height:14px;background:var(--bg);width:26px;margin:-1px auto 0;position:relative;top:-1px}
+/* hero */
+.hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative;padding:40px 20px}
+.hero .ur{color:var(--gold);font-size:clamp(20px,4vw,28px);margin:0}
+.num{font-family:"Cormorant Garamond",serif;font-weight:700;font-size:clamp(150px,38vw,330px);line-height:.85;margin:6px 0;background:linear-gradient(180deg,#fff3c9,var(--gold) 45%,var(--gold2));-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 8px 30px rgba(224,184,98,.25))}
+.hero h1{font-family:"Cormorant Garamond",serif;font-size:clamp(28px,6vw,52px);margin:0;font-weight:500;font-style:italic}
+.hero p{max-width:520px;color:var(--mute);margin:14px auto 28px}
+.btn{font:inherit;font-weight:500;cursor:pointer;border:1px solid var(--gold);color:var(--bg);background:linear-gradient(180deg,#f1d083,var(--gold));padding:12px 28px;border-radius:40px;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(224,184,98,.3)}
+.btn:focus-visible,.frame:focus-visible{outline:3px solid var(--rose);outline-offset:4px}
+.btn.ghost{background:transparent;color:var(--gold)}
+#fx{position:fixed;inset:0;pointer-events:none;z-index:50;width:100%;height:100%}
+.lantern{position:absolute;top:0;width:2px;background:var(--gold2);transform-origin:top;animation:sway 5s ease-in-out infinite}
+.lantern::after{content:"";position:absolute;bottom:-26px;left:-13px;width:28px;height:36px;border-radius:50% 50% 45% 45%;background:radial-gradient(circle at 50% 60%,#ffe9a3,var(--rose));box-shadow:0 0 30px 6px rgba(224,184,98,.45)}
+@keyframes sway{50%{transform:rotate(4deg)}0%,100%{transform:rotate(-4deg)}}
+/* cake */
+.cake{width:200px;margin:0 auto 24px;position:relative;height:150px}
+.tier{position:absolute;left:50%;transform:translateX(-50%);border-radius:10px 10px 6px 6px}
+.t1{bottom:0;width:200px;height:56px;background:linear-gradient(var(--rose),#a8445a)}
+.t2{bottom:56px;width:140px;height:44px;background:linear-gradient(#f7e3c0,#e0c08a)}
+.cn{position:absolute;bottom:100px;width:6px;height:26px;background:var(--ivory);border-radius:2px}
+.cn i{position:absolute;top:-16px;left:-3px;width:12px;height:16px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:radial-gradient(#fff,#ffb938);box-shadow:0 0 16px 4px rgba(255,185,56,.7);animation:fl .5s infinite alternate;transition:opacity .4s}
+.out i{opacity:0}
+@keyframes fl{to{transform:scale(1.15,.9) rotate(4deg)}}
+/* wishes */
+.wishes{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
+.card{padding:28px 26px;border:1px solid rgba(224,184,98,.4);border-radius:4px 28px 4px 28px;background:linear-gradient(160deg,rgba(255,255,255,.05),rgba(255,255,255,.01))}
+.card h3{font-family:"Cormorant Garamond",serif;font-size:26px;margin:0 0 8px;color:var(--gold)}
+.card p{margin:0;color:var(--ivory)}
+.card.big{grid-column:1/-1;text-align:center;border-radius:28px;padding:38px 28px}
+.card.big p{font-size:19px;max-width:640px;margin:auto}
+/* shers */
+.shers{display:grid;gap:26px}
+.sher{text-align:center;padding:34px 20px;background:rgba(255,255,255,.035);border-top:1px solid var(--gold2);border-bottom:1px solid var(--gold2)}
+.sher p{margin:0;font-size:clamp(20px,4.4vw,27px);color:var(--ivory)}
+.sher p{color:var(--gold)}
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:40px 28px;justify-items:center}
+.frame{position:relative;width:210px;aspect-ratio:3/4;border-radius:105px 105px 10px 10px;padding:11px;cursor:pointer;background:linear-gradient(135deg,#f6dc94,var(--gold2) 45%,#f6dc94 70%,var(--gold2));box-shadow:0 18px 40px rgba(0,0,0,.5),inset 0 0 0 2px rgba(255,255,255,.35);transition:transform .3s}
+.frame:nth-child(odd){transform:rotate(-2deg)}.frame:nth-child(even){transform:rotate(2deg)}
+.frame:hover{transform:rotate(0) scale(1.04)}
+.in{width:100%;height:100%;border-radius:94px 94px 4px 4px;background:#0a2220 center/cover;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;color:var(--mute);font-size:14px;overflow:hidden;box-shadow:inset 0 0 0 3px #0a2220}
+.in b{font-size:34px;color:var(--gold);font-weight:400}
+.cap{position:absolute;bottom:-30px;left:0;right:0;text-align:center;font-family:"Cormorant Garamond",serif;font-style:italic;color:var(--gold);font-size:18px}
+.frame input{display:none}
+/* letter */
+.letter{max-width:680px;margin:auto;padding:42px 30px;text-align:center;border:1px solid var(--gold);outline:1px solid rgba(224,184,98,.35);outline-offset:8px;border-radius:6px;background:rgba(255,255,255,.04)}
+.letter p{margin:0 0 14px}
+.sign{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:26px;color:var(--gold)}
+footer{text-align:center;padding:40px 20px 70px;color:var(--mute)}
+@media(prefers-reduced-motion:reduce){.lantern,.cn i{animation:none}html{scroll-behavior:auto}}
+.flow{max-width:640px;margin:auto}
+.flow p{margin:0 0 18px;font-size:18px}
+.flow .head{font-family:"Cormorant Garamond",serif;font-size:clamp(28px,6vw,40px);color:var(--gold);text-align:center;margin:30px 0 20px;line-height:1.2}
+.flow .em{font-family:"Cormorant Garamond",serif;font-size:23px;font-weight:700;font-style:italic;color:var(--gold);text-align:center}
+.flow .sher{margin:34px 0;padding:26px 14px}
+.flow .sher p{margin:0;font-size:clamp(19px,4.2vw,24px)}
+.flow .gal{margin:50px 0 56px;gap:46px 22px}
+.flow .frame{width:190px}
+.in img{width:100%;height:100%;object-fit:cover;display:block}
+</style>
+</head>
+<body>
+<!--
+  HOW TO EDIT THIS PAGE
+  1. TEXT: change any words inside <p>...</p> tags below. Urdu shers live in <div class="sher ur"> blocks.
+  2. PHOTOS: find <img src="" ...> inside each <label class="frame"> and put your picture between the quotes.
+       Same folder as this file:   <img src="photo1.jpg" alt="...">
+       A subfolder:                <img src="images/photo1.jpg" alt="...">
+       An online link:             <img src="https://example.com/pic.jpg" alt="...">
+     Leave src="" empty and the frame shows "Tap to add photo" so you can pick one from your device.
+  3. CAPTIONS: edit the text in <span class="cap">...</span>.
+  4. MORE FRAMES: copy one whole <label class="frame"> ... </label> block and paste it inside any <div class="gal">.
+  5. COLORS: change the values at the top of the <style> (--gold, --bg, --rose ...).
+-->
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<header class="hero">
+  <div class="lantern" style="left:8%;height:90px"></div>
+  <div class="lantern" style="left:20%;height:50px;animation-delay:-1s"></div>
+  <div class="lantern" style="right:20%;height:70px;animation-delay:-2s"></div>
+  <div class="lantern" style="right:8%;height:110px;animation-delay:-3s"></div>
+  <div class="num" aria-label="23">23</div>
+  <h1>Happy Birthday, Bhai Jaan🥳🎂</h1>
+  <button class="btn" id="go">Celebrate 🎉</button>
+</header>
+
+<section>
+  <span class="orn"></span>
+  <h2>Make a wish</h2>
+  <p class="sub">Blow out the candles, Bhai Jaan.</p>
+  <div class="cake" id="cake">
+    <div class="tier t2"></div><div class="tier t1"></div>
+    <div class="cn" style="left:62px"><i></i></div>
+    <div class="cn" style="left:97px"><i></i></div>
+    <div class="cn" style="left:132px"><i></i></div>
+  </div>
+  <div style="text-align:center"><button class="btn ghost" id="blow">Blow the candles 🕯️</button></div>
+</section>
+
+<section>
+  <span class="orn"></span>
+  <article class="flow">
+    <h3 class="head">Happiest 23rd Birthday to my dearest Bhai Jaan! ❤️🎂🥳🫂</h3>
+    <p>May Allah bless you with a very long, healthy, peaceful and beautiful life. May He fulfil every dream in your heart, accept every unspoken dua, protect you from every evil eye and bless you with endless happiness and success in both this world and the Hereafter. Ameen Summa Ameen. 🤲🏻❤️</p>
+    <div class="sher ur"><p>دعا ہے کہ ہر خوشی آپ کے نصیب میں ہو،<br>ہر کامیابی آپ کے قدموں میں ہو،<br>غم کی پرچھائی بھی آپ تک نہ پہنچے،<br>اور ہمیشہ مسکراہٹ آپ کے چہرے پر ہو۔ ❤️✨</p></div>
+    <p>Bhai Jaan, sometimes words are simply not enough to describe how much someone means to you, and for me, that someone is you.</p>
+    <p>I genuinely consider myself one of the luckiest people alive because Allah blessed me with a brother like you. If I were given a thousand chances to choose my brother, I would choose you every single time, without a second thought. ❤️</p>
+    <p>You’re not just my elder brother — you’re my strength, my comfort, my protector, my guide, my biggest supporter and one of the most precious people in my life.</p>
+    <div class="sher ur"><p>رشتے تو بہت ہیں اس دنیا میں،<br>مگر بھائی جیسا سہارا کہیں نہیں،<br>جس کے ہونے سے دل کو سکون ملے،<br>اس سے بڑی کوئی نعمت نہیں۔ 🫂❤️</p></div>
+    <div class="gal">
+      <label class="frame">
+        <div class="in"><img src="IMG_0926.jpg" alt="Photo 1"></div>
+        <span class="cap">Always together</span>
+      </label>
+      <label class="frame">
+        <div class="in"><img src="Copy of SNM_2829.jpg" alt="Photo 2"></div>
+        <span class="cap">Our best day</span>
+      </label>
+      <label class="frame">
+        <div class="in"><img src="IMG_6057.jpeg" alt="Photo 3"></div>
+        <span class="cap">Bhai-jan &amp; me</span>
+      </label>
+      <label class="frame">
+        <div class="in"><img src="IMG_3358.jpeg" alt="Photo 3"></div>
+        <span class="cap">clean shave boyz</span>
+      </label>
+    </div>
+    <p>Bhai Jaan, aap ki jagah meri zindagi mein na koi le sakta hai aur na kabhi le sakega. Aap ka hona hi mere liye Allah ki bohat bari ne’mat hai.</p>
+    <p>Aap ne hamesha mujhe sambhala, kabhi daanta, kabhi samjhaya, kabhi meri ghaltiyon ko nazarandaaz kiya aur kabhi mujhe sahi raasta dikhaya.</p>
+    <p class="em">And I appreciate you much more than I could ever put into words. ❤️</p>
+    <div class="sher ur"><p>بھائی کی ڈانٹ میں بھی محبت ہوتی ہے،<br>اس کی خاموشی میں بھی فکر ہوتی ہے،<br>خوش نصیب ہوتے ہیں وہ لوگ،<br>جن کے سر پر بڑے بھائی کی شفقت ہوتی ہے۔ 🤍</p></div>
+    <p>There is a different kind of peace in knowing that no matter how difficult life becomes, I have an elder brother who stands beside me.</p>
+    <p>When you’re with me, I feel protected. When I’m confused, I know I have someone to guide me. When things go wrong, I know I have someone I can turn to.</p>
+    <p>You are someone I can trust with my eyes closed, someone whose presence makes even the most difficult situations feel easier.</p>
+    <div class="sher ur"><p>جب میرے پاس میری فکر کرنے والا بھائی ہے،<br>تو مجھے دنیا کی پرواہ کیوں ہو؟<br>جس کے ہونے سے ہر خوف ختم ہو جائے،<br>وہ بھائی نہیں، اللہ کی خاص نعمت ہے۔ ❤️🫂</p></div>
+    <p>No matter how old we get, you’ll always be my Bhai Jaan, and I’ll always have the right to annoy you. That’s a lifetime subscription you cannot cancel! 😂🫂</p>
+    <div class="gal">
+      <label class="frame">
+        <div class="in"><img src="IMG_3261.jpeg" alt="Photo 4"></div>
+        <span class="cap"></span>
+      </label>
+      <label class="frame">
+        <div class="in"><img src="P5246213.JPG" alt="Photo 5"></div>
+        <span class="cap"></span>
+      </label>
+      <label class="frame">
+        <div class="in"><img src="Copy of SNM_2838.jpg" alt="Photo 6"></div>
+        <span class="cap"></span>
+      </label>
+    </div>
+    <p>I pray that one day you achieve everything you’ve ever dreamed of, that all your hard work pays off, and that you reach heights of success beyond your own imagination.</p>
+    <p>I want to see you living the life you’ve always wished for, achieving your goals, making our parents proud and smiling with genuine happiness.</p>
+    <p>And when that day comes, I’ll be among the happiest people in the world, because your success will always feel like my own. ❤️</p>
+    <p>As you begin this beautiful new chapter of your life, I hope your 23rd year becomes the beginning of something extraordinary.</p>
+    <p>May this year bring you closer to your dreams, give you countless reasons to smile and become a year that you will always remember with happiness.</p>
+    <p>No matter where life takes us, how much things change or how many years pass, you will always have a younger brother who loves you, respects you, believes in you and sincerely prays for your happiness and success.</p>
+    <p class="em">If I could ask Allah for one special gift today, it would be to keep you happy, healthy and safe throughout your life. ❤️</p>
+    <div class="sher ur"><p>میری خوش نصیبی ہے کہ آپ میرے بھائی ہیں،<br>میری دعاؤں میں ہمیشہ آپ کی خوشیاں ہیں،<br>اللہ سلامت رکھے آپ کو عمر بھر،<br>کیونکہ آپ سے جڑی میری بے شمار خوشیاں ہیں۔ 🤲🏻❤️</p></div>
+    <p>Hamesha khush rahen, hamesha muskurate rahen, hamesha kamyab rahen aur Allah aap ka saya hamesha hamare sar par salamat rakhe. Ameen. ❤️</p>
+    <p>You deserve every happiness, every blessing and every beautiful thing this world has to offer.</p>
+    <h3 class="head">Happy 23rd Birthday once again, my dearest Bhai Jaan! 🎂🥳❤️</h3>
+    <p class="em">My brother. My protector. My strength. My pride. My forever blessing.</p>
+    <p>Love you more than words could ever explain, Bhai Jaan. ❤️🫂🥰</p>
+    <p class="em">Allah aap ko hamesha khush aur salamat rakhe. Ameen Summa Ameen. 🤲🏻❤️</p>
+  </article>
+</section>
+
+<footer>Made with love for Bhai Jaan 🤍 · Ameen 🤲🏻</footer>
+
+<script>
+/* Frames: show the <img> if it has a src, otherwise offer "Tap to add photo" */
+document.querySelectorAll(".frame").forEach(f=>{
+  const box=f.querySelector(".in"),img=box.querySelector("img");
+  const src=img&&(img.getAttribute("src")||"").trim();
+  function placeholder(){
+    if(img)img.remove();
+    box.innerHTML='<b>+</b><span>Tap to add photo</span>';
+    const inp=document.createElement("input");inp.type="file";inp.accept="image/*";f.appendChild(inp);
+    f.tabIndex=0;f.style.cursor="pointer";
+    f.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();inp.click()}});
+    inp.addEventListener("change",()=>{const file=inp.files[0];if(!file)return;
+      const r=new FileReader();r.onload=()=>{box.innerHTML="";box.style.backgroundImage="url("+r.result+")"};r.readAsDataURL(file)});
+  }
+  if(!src)placeholder();else img.addEventListener("error",placeholder);
+});
+/* confetti */
+const cv=document.getElementById("fx"),cx=cv.getContext("2d");let P=[],run=false;
+function size(){cv.width=innerWidth;cv.height=innerHeight}size();addEventListener("resize",size);
+const cols=["#e0b862","#d4647a","#f7f0df","#6fc3b2","#ffb938"];
+function burst(n){for(let i=0;i<n;i++)P.push({x:Math.random()*cv.width,y:-20-Math.random()*200,vx:(Math.random()-.5)*3,vy:2+Math.random()*4,s:5+Math.random()*7,r:Math.random()*6,vr:(Math.random()-.5)*.3,c:cols[i%5]});
+  if(!run){run=true;tick()}}
+function tick(){cx.clearRect(0,0,cv.width,cv.height);
+  P.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.r+=p.vr;cx.save();cx.translate(p.x,p.y);cx.rotate(p.r);cx.fillStyle=p.c;cx.fillRect(-p.s/2,-p.s/4,p.s,p.s/2);cx.restore()});
+  P=P.filter(p=>p.y<cv.height+20);
+  if(P.length)requestAnimationFrame(tick);else{run=false;cx.clearRect(0,0,cv.width,cv.height)}}
+const still=matchMedia("(prefers-reduced-motion:reduce)").matches;
+if(!still)setTimeout(()=>burst(140),500);
+document.getElementById("go").onclick=()=>{if(!still)burst(200)};
+const cake=document.getElementById("cake"),blow=document.getElementById("blow");
+blow.onclick=()=>{const out=cake.classList.toggle("out");
+  blow.textContent=out?"Light them again 🕯️":"Blow the candles 🕯️";
+  if(out&&!still)burst(220)};
+</script>
+</body>
+</html>
